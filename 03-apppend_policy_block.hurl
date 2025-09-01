@@ -10,10 +10,10 @@ insecure: true
 	"params": [
 		{
 			"data": {
-				"_policy_block": "cust1234"
+				"_policy_block": "cust{{custid}}"
 			},
-			"revision note": "Inserted Policy Block cust1234",
-			"url": "pm/config/adom/SecureEdge/pkg/SecuredeEdge/firewall/policy"
+			"revision note": "Inserted Policy Block {{custid}}",
+			"url": "pm/config/adom/SecureEdge/pkg/SecureEdge/firewall/policy"
 		}
 	]
 }

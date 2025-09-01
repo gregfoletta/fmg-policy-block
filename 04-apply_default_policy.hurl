@@ -10,7 +10,7 @@ insecure: true
 		{
 			"data": {
 				"action": 1,
-				"policyid": 0,
+				"name": "Default Policy: cust{{custid}}",
 				"dstaddr": [
 					"all"
 				],
@@ -45,7 +45,7 @@ insecure: true
 			"url": "pm/config/adom/SecureEdge/pblock/cust{{custid}}/firewall/policy"
 		}
   ],
-  "id": 1025
+  "id": 999
 }
 
 

@@ -1,0 +1,11 @@
+{% import 'SecureEdge_Data' as se with context %}
+
+{% for customer in se.customers %}
+
+config system virtual-wire-pair
+	edit "{{customer.name}}"
+		set member "{{customer.name}}_in" "{{customer.name}}_out"
+	next
+end
+
+{% endfor %}

@@ -1,0 +1,18 @@
+{% import 'SecureEdge_Data' as se with context %}
+
+{% for customer in se.customers %}
+
+config system interface
+	edit "{{customer.name}}_in"
+		set vdom "SecureEdge"
+    	set interface "port2"
+    	set vlanid "{{customer.vlans.in}}"
+	next
+    edit "{{customer.name}}_out"
+        set vdom "SecureEdge"
+        set interface "port3"
+        set vlanid "{{customer.vlans.out}}"
+    next
+end
+
+{% endfor %}
